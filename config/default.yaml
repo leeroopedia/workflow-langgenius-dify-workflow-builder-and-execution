@@ -1,0 +1,27 @@
+# Dify Workflow Builder - Default Configuration
+# Copy this file and customize for your environment.
+
+# Dify API connection
+api:
+  base_url: "http://localhost/v1"
+  # API key from Dify console (Settings > API Keys)
+  api_key: ""
+  timeout: 60
+
+# Workflow creation defaults
+workflow:
+  # "workflow" for standard single-run, "advanced-chat" for conversational
+  mode: "workflow"
+  default_icon_background: "#FFEAD5"
+
+# Execution settings
+execution:
+  # "streaming" or "blocking"
+  response_mode: "streaming"
+  # Max seconds to wait for a blocking run
+  blocking_timeout: 300
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
